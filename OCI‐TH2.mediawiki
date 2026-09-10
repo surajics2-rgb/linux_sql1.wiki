@@ -1,5 +1,5 @@
 
-<img width="1024" height="574" alt="cloud-computing-diagram" src="https://github.com/user-attachments/assets/5e0624c0-ecea-4e76-89c2-ec7d497c1e68" />
+
 1. *What is Tenancy ?
 
 * Tenancy is a legal right to occupy any place space etc. As In oracle cloud isolate and secure environment for our organization using resource compartment and all organization have one tenancy.
@@ -11,8 +11,6 @@ managing, storing, reply our request that is called data center.
 
 3.what is cloud?
 *cloud is a global network of remote servers housed in large data centers that store, manage, and process data over the internet instead of on a local computer or hard drive.
-
-
 4. what is Region in cloud?
 *(A cloud region is a specific physical geographical area where a cloud provider houses a cluster of data centers)
 
